@@ -1,7 +1,7 @@
 class f1{
   public static void main(String[] args) {
-    int a=10;
-    int b = 10;
+    double a =10.9;
+    double b = 10.3;
     System.out.println(a+b);
 
   }
